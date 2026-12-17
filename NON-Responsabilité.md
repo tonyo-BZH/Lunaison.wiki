@@ -8,9 +8,8 @@
 
 3. Exactitude des informations affichées : elles peuvent être absentes, incomplètes, erronées de part des simplifications de schématisation effectuées afin de produire une animation éducative. Ces informations n’ont aucune valeur probante et ne doivent pas servir de preuve ni de base à une décision importante sans vérification indépendante.
 
-5. Services et composants tiers. L’application utilise des services et composants qui n’appartiennent pas à l’auteur : fonds de carte de la NASA (pour la texture de la Terre et de la Lune), liens vers GitHub, bibliothèques logicielles et police de caractères intégrées. Ils sont soumis à leurs propres conditions d’utilisation et de licence, que l’utilisateur s’engage à respecter, notamment les mentions de source. L’auteur ne contrôle ni leur disponibilité, ni leur contenu, ni leur évolution, et n’est lié à aucun de ces services. Les noms et logos cités restent la propriété de leurs titulaires. Le clic sur un lien externe fait quitter l’application ; l’utilisation de ces sites relève de leurs propres règles.
+4. Services et composants tiers. L’application utilise des services et composants qui n’appartiennent pas à l’auteur : fonds de carte de la NASA (pour la texture de la Terre et de la Lune), liens vers GitHub, bibliothèques logicielles et police de caractères intégrées. Ils sont soumis à leurs propres conditions d’utilisation et de licence, que l’utilisateur s’engage à respecter, notamment les mentions de source. L’auteur ne contrôle ni leur disponibilité, ni leur contenu, ni leur évolution, et n’est lié à aucun de ces services. Les noms et logos cités restent la propriété de leurs titulaires. Le clic sur un lien externe fait quitter l’application ; l’utilisation de ces sites relève de leurs propres règles.
 
+5. Mises à jour et assistance. La vérification de version est donnée à titre informatif. L’auteur ne s’engage ni à maintenir, ni à faire évoluer l’application, ni à fournir une assistance, et peut cesser son développement à tout moment.
 
-8. Mises à jour et assistance. La vérification de version est donnée à titre informatif. L’auteur ne s’engage ni à maintenir, ni à faire évoluer l’application, ni à fournir une assistance, et peut cesser son développement à tout moment.
-
-9. Acceptation. L’utilisation de _Lunaison_ vaut acceptation du présent article.
+6. Acceptation. L’utilisation de _Lunaison_ vaut acceptation du présent article.
